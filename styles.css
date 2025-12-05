@@ -1,0 +1,676 @@
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    margin: 15%;
+    color: aliceblue;
+    background-color: black;  
+}
+.key{
+    width: 1.5rem;
+    color: black;
+
+    
+}
+.first-line{
+    display: flex;  
+}
+.second-line{
+    display: flex;
+}
+#Esc{
+    background-color:gray;
+    width: 6rem;
+    padding:10px;
+    margin: 3px;
+    border: 2px solid whitesmoke;
+    border-radius: 5px;
+    text-align: center;
+    cursor: pointer;
+    outline: none;
+    box-shadow: 0 1px #999;
+    
+}
+
+#Esc:hover{background-color: aquamarine; }
+
+#F1{
+    background-color:gray;
+    padding:10px;
+     margin: 3px;
+      border: 2px solid whitesmoke;
+    border-radius: 5px;
+}
+#F1:hover{background-color: aquamarine; }
+#F2{
+    background-color:gray;
+    padding:10px;
+     margin: 3px;
+     border: 2px solid whitesmoke;
+     border-radius: 5px;
+}
+#F2:hover{background-color: aquamarine; }
+#F3{
+    background-color:gray;
+    padding:10px;
+     margin: 3px;
+      border: 2px solid whitesmoke;
+    border-radius: 5px;
+}
+#F3:hover{background-color: aquamarine; }
+
+#F4{
+    background-color:gray;
+    padding:10px;
+     margin: 3px; border: 2px solid whitesmoke;
+    border-radius: 5px;
+}
+#F4:hover{background-color: aquamarine; }
+#F5{
+    background-color:gray;
+    padding:10px;
+     margin: 3px;
+      border: 2px solid whitesmoke;
+    border-radius: 5px;
+}
+#F5:hover{background-color: aquamarine; }
+#F6{
+    background-color:gray;
+    padding:10px;
+     margin: 3px;
+      border: 2px solid whitesmoke;
+    border-radius: 5px;
+}
+#F6:hover{background-color: aquamarine; }
+#F7{
+    background-color:gray;
+    padding:10px;
+     margin: 3px; border: 2px solid whitesmoke;
+    border-radius: 5px;
+
+}
+#F7:hover{background-color: aquamarine; }
+#F8{
+    background-color:gray;
+    padding:10px;
+     margin: 3px;
+      border: 2px solid whitesmoke;
+      border-radius: 3px;
+}
+#F8:hover{background-color: aquamarine; }
+#F9{
+    background-color:gray;
+    padding:10px;
+     margin: 3px;
+      border: 2px solid whitesmoke;
+    border-radius: 5px;
+}
+#f9:hover{background-color: aquamarine; }
+#F10{
+    background-color:gray;
+    padding:10px;
+     margin: 3px;
+      border: 2px solid whitesmoke;
+    border-radius: 5px;
+}
+#F10:hover{background-color: aquamarine; }
+#F11{
+    background-color:gray;
+    padding:10px;
+     margin: 3px;
+      border: 2px solid whitesmoke;
+    border-radius: 5px;
+}
+#F11:hover{background-color: aquamarine; }
+#F12{
+    background-color:gray;
+    padding:10px;
+     margin: 3px;
+      border: 2px solid whitesmoke;
+    border-radius: 5px;
+    width: 3rem;
+}
+#F12:hover{background-color: aquamarine; }
+#infinite{
+    background-color:gray;
+    padding:10px;
+     margin: 3px;
+      border: 2px solid whitesmoke;
+    border-radius: 5px;
+}
+#infinite:hover{background-color: aquamarine; }
+#one{
+    background-color:gray;
+    padding:10px;
+     margin: 3px;
+      border: 2px solid whitesmoke;
+    border-radius: 5px;
+}
+#one:hover{background-color: aquamarine; }
+#two{
+    background-color:gray;
+    padding:10px;
+     margin: 3px;
+      border: 2px solid whitesmoke;
+    border-radius: 5px;
+}
+#two:hover{background-color: aquamarine; }
+#three{
+    background-color:gray;
+    padding:10px;
+     margin: 3px;
+      border: 2px solid whitesmoke;
+    border-radius: 5px;
+}
+#three:hover{background-color: aquamarine; }
+#four{
+    background-color:gray;
+    padding:10px;
+     margin: 3px;
+      border: 2px solid whitesmoke;
+    border-radius: 5px;
+    
+}
+#four:hover{background-color: aquamarine; }
+#five{
+    background-color:gray;
+    padding:10px;
+     margin: 3px;
+    border: 2px solid whitesmoke;
+    border-radius: 5px;
+}
+#five:hover{background-color: aquamarine; }
+#six{
+    background-color:gray;
+    padding:10px;
+      margin: 3px;
+       border: 2px solid whitesmoke;
+    border-radius: 5px;
+}
+#six:hover{background-color: aquamarine; }
+#seven{
+    background-color:gray;
+    padding:10px;
+     margin: 3px;
+    border: 2px solid whitesmoke;
+    border-radius: 5px;
+}
+#seven:hover{background-color: aquamarine; }
+#eight{
+    background-color:gray;
+    padding:10px;
+     margin: 3px;
+      border: 2px solid whitesmoke;
+    border-radius: 5px;
+}
+#eight:hover{background-color: aquamarine; }
+#nine{
+    background-color:gray;
+    padding:10px;
+     margin: 3px;
+      border: 2px solid whitesmoke;
+    border-radius: 5px;
+}
+#nine:hover{background-color: aquamarine; }
+#zero{
+    background-color:gray;
+    padding:10px;
+     margin: 3px;
+       border: 2px solid whitesmoke;
+    border-radius: 5px;
+}
+#zero:hover{background-color: aquamarine; }
+#hyphen{
+    background-color:gray;
+    padding:10px;
+      margin: 3px;
+       border: 2px solid whitesmoke;
+    border-radius: 5px;
+}
+#hyphen:hover{background-color: aquamarine; }
+
+#equal{
+    background-color:gray;
+    padding:10px;
+      margin: 3px;
+       border: 2px solid whitesmoke;
+    border-radius: 5px;
+}
+#equal:hover{background-color: aquamarine; }
+#Backspace{
+    background-color:gray;
+    width: 4rem;
+    padding:10px;
+    margin: 3px;
+    border: 2px solid whitesmoke;
+    border-radius: 5px;
+}
+#Backspace:hover{background-color: aquamarine; }
+.third-line{
+    display: flex;
+}
+
+#tab{
+    background-color:gray;
+    padding:10px;
+     margin: 3px;
+     width:4rem;
+      border: 2px solid whitesmoke;
+    border-radius: 5px;
+}
+#teb:hover{background-color: aquamarine; }
+#Q{
+    background-color:gray;
+    padding:10px;
+     margin: 3px;
+     border: 2px solid whitesmoke;
+     border-radius: 5px;
+}
+#Q:hover{background-color: aquamarine; }
+#W{
+    background-color:gray;
+    padding:10px;
+     margin: 3px;
+      border: 2px solid whitesmoke;
+    border-radius: 5px;
+}
+#W:hover{background-color: aquamarine; }
+#E{
+    background-color:gray;
+    padding:10px;
+     margin: 3px; border: 2px solid whitesmoke;
+    border-radius: 5px;
+}
+#E:hover{background-color: aquamarine; }
+#R{
+    background-color:gray;
+    padding:10px;
+     margin: 3px;
+      border: 2px solid whitesmoke;
+    border-radius: 5px;
+}
+#R:hover{background-color: aquamarine; }
+#T{
+    background-color:gray;
+    padding:10px;
+     margin: 3px;
+      border: 2px solid whitesmoke;
+    border-radius: 5px;
+}
+#T:hover{background-color: aquamarine; }
+#Y{
+    background-color:gray;
+    padding:10px;
+     margin: 3px; border: 2px solid whitesmoke;
+    border-radius: 5px;
+
+}
+#Y:hover{background-color: aquamarine; }
+#U{
+    background-color:gray;
+    padding:10px;
+     margin: 3px;
+      border: 2px solid whitesmoke;
+    border-radius: 3px;
+}
+#U:hover{background-color: aquamarine; }
+#I{
+    background-color:gray;
+    padding:10px;
+     margin: 3px;
+      border: 2px solid whitesmoke;
+    border-radius: 5px;
+}
+#I:hover{background-color: aquamarine; }
+#O{
+    background-color:gray;
+    padding:10px;
+     margin: 3px;
+      border: 2px solid whitesmoke;
+    border-radius: 5px;
+}
+#O:hover{background-color: aquamarine; }
+#P{
+    background-color:gray;
+    padding:10px;
+     margin: 3px;
+      border: 2px solid whitesmoke;
+    border-radius: 5px;
+}
+#P:hover{background-color: aquamarine; }
+#start-curly{
+    background-color:gray;
+    padding:10px;
+     margin: 3px;
+      border: 2px solid whitesmoke;
+    border-radius: 5px;
+}
+#start-curly:hover{background-color: aquamarine; }
+#End-curly{
+    background-color:gray;
+    padding:10px;
+     margin: 3px;
+      border: 2px solid whitesmoke;
+    border-radius: 5px;
+}
+#End-curly:hover{background-color: aquamarine; }
+#staright{
+    background-color:gray;
+    padding:10px;
+     margin: 3px;
+      border: 2px solid whitesmoke;
+    border-radius: 5px;
+}
+#staright:hover{background-color: aquamarine; }
+
+.fourth-line{
+    display: flex;
+}
+
+#caps-lock{
+    background-color:gray;
+    padding:10px;
+     margin: 3px;
+     width:4.5rem;
+    border: 2px solid whitesmoke;
+    border-radius: 5px;
+}
+#caps-lock:hover{background-color: aquamarine; }
+#A{
+    background-color:gray;
+    padding:10px;
+     margin: 3px;
+     border: 2px solid whitesmoke;
+     border-radius: 5px;
+}
+#A:hover{background-color: aquamarine; }
+
+#S{
+    background-color:gray;
+    padding:10px;
+     margin: 3px;
+      border: 2px solid whitesmoke;
+    border-radius: 5px;
+}
+#S:hover{background-color: aquamarine; }
+#D{
+    background-color:gray;
+    padding:10px;
+     margin: 3px; border: 2px solid whitesmoke;
+    border-radius: 5px;
+}
+#D:hover{background-color: aquamarine; }
+#F{
+    background-color:gray;
+    padding:10px;
+     margin: 3px;
+      border: 2px solid whitesmoke;
+    border-radius: 5px;
+}
+#F:hover{background-color: aquamarine; }
+#G{
+    background-color:gray;
+    padding:10px;
+     margin: 3px;
+      border: 2px solid whitesmoke;
+    border-radius: 5px;
+}
+#G:hover{background-color: aquamarine; }
+#H{
+    background-color:gray;
+    padding:10px;
+     margin: 3px; border: 2px solid whitesmoke;
+    border-radius: 5px;
+
+}
+#H:hover{background-color: aquamarine; }
+#J{
+    background-color:gray;
+    padding:10px;
+     margin: 3px;
+      border: 2px solid whitesmoke;
+    border-radius: 3px;
+}
+#J:hover{background-color: aquamarine; }
+#K{
+    background-color:gray;
+    padding:10px;
+     margin: 3px;
+      border: 2px solid whitesmoke;
+    border-radius: 5px;
+}
+#K:hover{background-color: aquamarine; }
+
+#L{
+    background-color:gray;
+    padding:10px;
+     margin: 3px;
+      border: 2px solid whitesmoke;
+    border-radius: 5px;
+}
+#L:hover{background-color: aquamarine; }
+
+#semicolon{
+    background-color:gray;
+    padding:10px;
+     margin: 3px;
+      border: 2px solid whitesmoke;
+    border-radius: 5px;
+}
+#semicolon:hover{background-color: aquamarine; }
+#double-inverted-comma{
+    background-color:gray;
+    padding:10px;
+     margin: 3px;
+      border: 2px solid whitesmoke;
+    border-radius: 5px;
+}
+#double-inverted-comma:hover{background-color: aquamarine; }
+
+#enter{
+    background-color:gray;
+    padding:10px;
+     margin: 3px;
+      border: 2px solid whitesmoke;
+    border-radius: 5px;
+    width:4.5rem;
+}
+#enter:hover{background-color: aquamarine; }
+.fifth-line{
+    display: flex;
+}
+
+#Shift{
+    background-color:gray;
+    padding:10px;
+     margin: 3px;
+     width:6rem;
+    border: 2px solid whitesmoke;
+    border-radius: 5px;
+}
+#Shift:hover{background-color: aquamarine; }
+
+#Z{
+    background-color:gray;
+    padding:10px;
+     margin: 3px;
+     border: 2px solid whitesmoke;
+     border-radius: 5px;
+}
+#z:hover{background-color: aquamarine; }
+#X{
+    background-color:gray;
+    padding:10px;
+     margin: 3px;
+      border: 2px solid whitesmoke;
+    border-radius: 5px;
+}
+#x:hover{background-color: aquamarine; }
+#C{
+    background-color:gray;
+    padding:10px;
+     margin: 3px; border: 2px solid whitesmoke;
+    border-radius: 5px;
+}
+#c:hover{background-color: aquamarine; }
+#V{
+    background-color:gray;
+    padding:10px;
+     margin: 3px;
+      border: 2px solid whitesmoke;
+    border-radius: 5px;
+}
+#V:hover{background-color: aquamarine; }
+#B{
+    background-color:gray;
+    padding:10px;
+     margin: 3px;
+      border: 2px solid whitesmoke;
+    border-radius: 5px;
+}
+#B:hover{background-color: aquamarine; }
+#N{
+    background-color:gray;
+    padding:10px;
+     margin: 3px; border: 2px solid whitesmoke;
+    border-radius: 5px;
+
+}
+#N:hover{background-color: aquamarine; }
+#M{
+    background-color:gray;
+    padding:10px;
+     margin: 3px;
+      border: 2px solid whitesmoke;
+    border-radius: 3px;
+}
+#M:hover{background-color: aquamarine; }
+#less-than{
+    background-color:gray;
+    padding:10px;
+     margin: 3px;
+      border: 2px solid whitesmoke;
+    border-radius: 5px;
+}
+#less-than:hover{background-color: aquamarine; }
+#greter-than{
+    background-color:gray;
+    padding:10px;
+     margin: 3px;
+      border: 2px solid whitesmoke;
+    border-radius: 5px;
+}
+#greter-than:hover{background-color: aquamarine; }
+#question-mark{
+    background-color:gray;
+    padding:10px;
+     margin: 3px;
+      border: 2px solid whitesmoke;
+    border-radius: 5px;
+}
+#question-mark:hover{background-color: aquamarine; }
+#shift1{
+    background-color:gray;
+    padding:10px;
+     margin: 3px;
+      border: 2px solid whitesmoke;
+    border-radius: 5px;
+    width:6rem;
+}
+#shift1:hover{background-color: aquamarine; }
+.sixth-line{
+    display: flex;
+}
+
+
+#ctrl{
+    background-color:gray;
+    padding:10px;
+     margin: 3px;
+     width:3rem;
+    border: 2px solid whitesmoke;
+    border-radius: 5px;
+}
+#ctrl:hover{background-color: aquamarine; }
+#fn{
+    background-color:gray;
+    padding:10px;
+     margin: 3px;
+     border: 2px solid whitesmoke;
+     border-radius: 5px;
+}
+#fn:hover{background-color: aquamarine; }
+#window-key{
+    background-color:gray;
+    padding:10px;
+     margin: 3px;
+      border: 2px solid whitesmoke;
+    border-radius: 5px;
+}
+#window-key:hover{background-color: aquamarine; }
+#alt{
+    background-color:gray;
+    padding:10px;
+     margin: 3px; border: 2px solid whitesmoke;
+    border-radius: 5px;
+}
+#alt:hover{background-color: aquamarine; }
+#space{
+    background-color:gray;
+    padding:10px;
+     margin: 3px;
+      border: 2px solid whitesmoke;
+    border-radius: 5px;
+    width:15rem;
+}
+#space:hover{background-color: aquamarine; }
+#alt1{
+    background-color:gray;
+    padding:10px;
+     margin: 3px;
+      border: 2px solid whitesmoke;
+    border-radius: 5px;
+}
+#alt:hover{background-color: aquamarine; }
+#ctrl1{
+    background-color:gray;
+    padding:10px;
+     margin: 3px;
+      border: 2px solid rgb(255, 255, 255);
+    border-radius: 5px;
+
+}
+#ctrl1:hover{background-color: aquamarine; }
+#left-arrow{
+    background-color:gray;
+    padding:10px;
+     margin: 3px;
+     border: 2px solid rgb(235, 235, 235);
+    border-radius: 5px;
+
+}
+#left-arrow:hover{background-color: aquamarine; }
+
+#right-arrow{
+    background-color:gray;
+    padding:10px;
+     margin: 3px;
+      border: 2px solid rgb(255, 255, 255);
+    border-radius: 5px;
+
+}
+#right-arrow:hover{background-color: aquamarine; }
+
+#down{
+    background-color:gray;
+    padding:10px;
+     margin: 3px;
+      border: 2px solid rgb(255, 255, 255);
+    border-radius: 5px;
+
+}
+#down:hover{background-color: aquamarine; }
+h1{
+  font: 5rem;
+}
+
